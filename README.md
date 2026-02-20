@@ -1,20 +1,20 @@
 # ShopHub - E-Commerce with Conversational AI Chatbot
 
-## 📋 Project Overview
+## Project Overview
 
 **ShopHub** is an intelligent e-commerce platform featuring a **conversational AI chatbot** powered by real-time sentiment analysis and emotion detection. The chatbot understands customer emotions from voice or text input and provides empathetic, context-aware responses to support inquiries, product questions, and complaint resolution.
 
 ### Key Features
-- 🎤 **Real-time Voice Recognition** - Convert speech to text using Web Speech API
-- 😊 **Emotion Detection** - Analyze sentiment and classify emotions (Happy, Sad, Angry, Confused, Neutral)
-- 💬 **Smart Responses** - Context-aware responses tailored to customer emotions and situations
-- 🛒 **Shopping Cart** - Full e-commerce functionality with product browsing and purchasing
-- 👤 **User Authentication** - Secure login/signup with localStorage persistence
-- 📱 **Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
+- **Real-time Voice Recognition** - Convert speech to text using Web Speech API
+- **Emotion Detection** - Analyze sentiment and classify emotions (Happy, Sad, Angry, Confused, Neutral)
+- **Smart Responses** - Context-aware responses tailored to customer emotions and situations
+- **Shopping Cart** - Full e-commerce functionality with product browsing and purchasing
+- **User Authentication** - Secure login/signup with localStorage persistence
+- **Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ```
 Group_SDSR Conversational AI_Assignment 2/
@@ -36,7 +36,7 @@ Group_SDSR Conversational AI_Assignment 2/
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 - Node.js (v14 or higher)
@@ -70,7 +70,7 @@ Open the main `index.html` file in your browser. The frontend will automatically
 
 ---
 
-## 🎤 Voice-to-Text Conversion Process
+## Voice-to-Text Conversion Process
 
 ### Overview
 Voice input is converted to text using the **Web Speech API**, a browser-native JavaScript feature. This process is completely client-side - no external services needed beyond Google's speech recognition servers.
@@ -172,7 +172,7 @@ micButton.addEventListener('click', () => {
 
 ---
 
-## 💭 Sentiment Analysis & Emotion Detection
+## Sentiment Analysis & Emotion Detection
 
 ### How Sentiment Scores Work
 
@@ -278,7 +278,7 @@ Input: "I love this headphone! It's amazing and sounds excellent!"
 Keywords found: "love", "amazing", "excellent"
 Result: emotion = "happy", intensity = "strong"
 Sentiment score: +6
-Response: "That's wonderful to hear! 😊 I'm so glad you're excited!
+Response: "That's wonderful to hear! I'm so glad you're excited!
            Wireless Headphones ($79.99) - High-quality sound with noise cancellation..."
 ```
 
@@ -288,7 +288,7 @@ Input: "My order is delayed and I'm very frustrated!"
 Keywords found: "delayed", "frustrated"
 Result: emotion = "angry", intensity = "strong"
 Sentiment score: -4
-Special Response: "I sincerely apologize for the shipping delay! 📦
+Special Response: "I sincerely apologize for the shipping delay! 
                    I understand how frustrating it is...
                    [Full complaint resolution options provided]"
 ```
@@ -299,13 +299,13 @@ Input: "I'm confused about how to return my purchase?"
 Keywords found: "confused", "return"
 Result: emotion = "confused", intensity = "mild"
 Sentiment score: -1
-Response: "No worries! I know it can be confusing. 🤔 Let me clarify...
+Response: "No worries! I know it can be confusing. Let me clarify...
            30-day money-back guarantee covers all products..."
 ```
 
 ---
 
-## 🎯 Smart Response Generation
+## Smart Response Generation
 
 ### Problem: Generic Chatbots Are Unhelpful
 Many chatbots simply search a knowledge base and return FAQ answers, regardless of customer emotion or context.
@@ -335,21 +335,21 @@ if (isSadOrAngry && mentionsShipping) {
 
 **Example Response:**
 ```
-I sincerely apologize for the shipping delay! 📦
+I sincerely apologize for the shipping delay! 
 
 I understand how frustrating it is to wait for your order.
 
-🔍 SHIPPING SUPPORT:
+SHIPPING SUPPORT:
 • Track your order status in real-time from your account dashboard
 • Standard: Free on orders over $50, 5-7 business days
 • Express: $9.99 for 2-3 business days
 
-⚡ NEXT STEPS:
+NEXT STEPS:
 1. Check your order status using your tracking number
 2. If still delayed, we can investigate immediately
 3. You may be eligible for partial refund or discount
 
-📞 PRIORITY SUPPORT:
+PRIORITY SUPPORT:
 Email: support@shophub.com | Phone: 1-800-746-7482
 ```
 
@@ -374,15 +374,15 @@ if ((isSadOrAngry && mentionsProduct) || mentionsComplaint) {
 
 **Example Response:**
 ```
-I'm very sorry to hear that! 😔
+I'm very sorry to hear that! 
 
-🛠️ YOUR OPTIONS:
-1. 🔄 Return/Refund - 30-day money-back guarantee covers all products
-2. 🔀 Exchange - Browse similar or alternative products
-3. 📝 File a Complaint - Tell us what went wrong so we improve
-4. 👥 Speak to Support - Our team will investigate immediately
+YOUR OPTIONS:
+1. Return/Refund - 30-day money-back guarantee covers all products
+2. Exchange - Browse similar or alternative products
+3. File a Complaint - Tell us what went wrong so we improve
+4. Speak to Support - Our team will investigate immediately
 
-📞 PRIORITY SUPPORT:
+PRIORITY SUPPORT:
 Email: support@shophub.com | Phone: 1-800-746-7482
 ```
 
@@ -492,7 +492,7 @@ Content-Type: application/json
 
 ---
 
-## 📱 Frontend Features
+## Frontend Features
 
 ### Voice Recognition (`script.js` Lines 1-450)
 
@@ -566,7 +566,7 @@ localStorage.setItem('user', JSON.stringify({
 
 ---
 
-## 🎨 Frontend Styling (`styles.css`)
+## Frontend Styling (`styles.css`)
 
 ### Responsive Design Strategy
 ```css
@@ -609,7 +609,7 @@ localStorage.setItem('user', JSON.stringify({
 
 ---
 
-## ❓ Q&A: Questions & Answers from Development
+## Q&A: Questions & Answers from Development
 
 ### Q1: How exactly does voice get converted to text?
 
@@ -847,7 +847,7 @@ localStorage.setItem('cart', JSON.stringify([
 ```
 
 **Security Notes:**
-⚠️ **This is a DEMO - NOT production-ready!**
+**This is a DEMO - NOT production-ready!**
 - Passwords are stored as plain text (should be hashed)
 - Data visible to any JavaScript on the page
 - No encryption of sensitive data
@@ -863,7 +863,7 @@ localStorage.setItem('cart', JSON.stringify([
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Issue: "Network error" appears when trying voice
 
@@ -900,7 +900,7 @@ npm start
 
 ---
 
-## 📚 Knowledge Base Categories
+## Knowledge Base Categories
 
 The backend knowledge base includes:
 
@@ -917,7 +917,7 @@ The backend knowledge base includes:
 
 ---
 
-## 🎓 Key Learnings
+## Key Learnings
 
 ### 1. Web Speech API Requires Continuous Configuration
 - Default settings stop after first pause
@@ -946,7 +946,7 @@ The backend knowledge base includes:
 
 ---
 
-## 📖 Code References
+## Code References
 
 ### Frontend
 - **Voice Setup**: `script.js` lines 17-27
@@ -965,7 +965,7 @@ The backend knowledge base includes:
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 1. **Multi-Language Support** - Detect and respond in user's language
 2. **Real Database** - Replace localStorage with MongoDB/PostgreSQL
@@ -978,11 +978,11 @@ The backend knowledge base includes:
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes as part of the BITS Pilani Conversational AI Assignment.
 
 ---
 
-**Last Updated**: December 2024  
-**Project by**: Group SDSR - BITS Pilani, Third Semester, Conversational AI
+**Last Updated**: December 2025  
+**Project by**: Rupam Mahato - BITS Pilani, Third Semester, Conversational AI
