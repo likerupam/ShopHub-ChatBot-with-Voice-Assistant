@@ -1,0 +1,15 @@
+{
+  "name": "chat-backend",
+  "version": "1.0.0",
+  "description": "Support chat backend with Express",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "sentiment": "^5.0.1"
+  }
+}
